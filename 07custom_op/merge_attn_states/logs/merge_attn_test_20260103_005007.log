@@ -1,0 +1,298 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.12, pytest-9.0.2, pluggy-1.6.0
+rootdir: /mnt/d/workspace/pytorch_demo/07custom_op/merge_attn_states
+ninja: no work to do.
+collected 15 items
+
+test_merge_attn_states.py 
+NUM_TOKENS:512, NUM_HEADS:16, HEAD_SIZE:128, DTYPE: torch.float32, Device: NVIDIA GeForce RTX 4070
+ Torch time: 0.226013ms
+Triton time: 0.049254ms
+  CUDA time: 0.012296ms, Performance: 4.00573x
+----------------------------------------------------------------------------------------------------
+Output all match, max abs diff:
+(Triton vs Torch) : 7.152557373046875e-07
+  (CUDA vs Torch) : 2.384185791015625e-07
+  (CUDA vs Triton): 7.152557373046875e-07
+----------------------------------------------------------------------------------------------------
+Output LSE all match, max abs diff:
+(Triton vs Torch) : 2.384185791015625e-07
+  (CUDA vs Torch) : 0.0
+  (CUDA vs Triton): 2.384185791015625e-07
+----------------------------------------------------------------------------------------------------
+All output values test passed! All inf values are correctly replaced with -inf.
+----------------------------------------------------------------------------------------------------
+.
+NUM_TOKENS:613, NUM_HEADS:16, HEAD_SIZE:128, DTYPE: torch.float32, Device: NVIDIA GeForce RTX 4070
+ Torch time: 0.223136ms
+Triton time: 0.045064ms
+  CUDA time: 0.022238ms, Performance: 2.02640x
+----------------------------------------------------------------------------------------------------
+Output all match, max abs diff:
+(Triton vs Torch) : 7.152557373046875e-07
+  (CUDA vs Torch) : 2.384185791015625e-07
+  (CUDA vs Triton): 7.152557373046875e-07
+----------------------------------------------------------------------------------------------------
+Output LSE all match, max abs diff:
+(Triton vs Torch) : 2.384185791015625e-07
+  (CUDA vs Torch) : 0.0
+  (CUDA vs Triton): 2.384185791015625e-07
+----------------------------------------------------------------------------------------------------
+All output values test passed! All inf values are correctly replaced with -inf.
+----------------------------------------------------------------------------------------------------
+.
+NUM_TOKENS:1536, NUM_HEADS:16, HEAD_SIZE:128, DTYPE: torch.float32, Device: NVIDIA GeForce RTX 4070
+ Torch time: 0.319528ms
+Triton time: 0.074086ms
+  CUDA time: 0.041350ms, Performance: 1.79167x
+----------------------------------------------------------------------------------------------------
+Output all match, max abs diff:
+(Triton vs Torch) : 7.152557373046875e-07
+  (CUDA vs Torch) : 2.384185791015625e-07
+  (CUDA vs Triton): 7.152557373046875e-07
+----------------------------------------------------------------------------------------------------
+Output LSE all match, max abs diff:
+(Triton vs Torch) : 2.384185791015625e-07
+  (CUDA vs Torch) : 0.0
+  (CUDA vs Triton): 2.384185791015625e-07
+----------------------------------------------------------------------------------------------------
+All output values test passed! All inf values are correctly replaced with -inf.
+----------------------------------------------------------------------------------------------------
+.
+NUM_TOKENS:1724, NUM_HEADS:16, HEAD_SIZE:128, DTYPE: torch.float32, Device: NVIDIA GeForce RTX 4070
+ Torch time: 0.354813ms
+Triton time: 0.121526ms
+  CUDA time: 0.092602ms, Performance: 1.31236x
+----------------------------------------------------------------------------------------------------
+Output all match, max abs diff:
+(Triton vs Torch) : 7.152557373046875e-07
+  (CUDA vs Torch) : 4.76837158203125e-07
+  (CUDA vs Triton): 4.76837158203125e-07
+----------------------------------------------------------------------------------------------------
+Output LSE all match, max abs diff:
+(Triton vs Torch) : 2.384185791015625e-07
+  (CUDA vs Torch) : 0.0
+  (CUDA vs Triton): 2.384185791015625e-07
+----------------------------------------------------------------------------------------------------
+All output values test passed! All inf values are correctly replaced with -inf.
+----------------------------------------------------------------------------------------------------
+.
+NUM_TOKENS:4096, NUM_HEADS:16, HEAD_SIZE:128, DTYPE: torch.float32, Device: NVIDIA GeForce RTX 4070
+ Torch time: 1.041728ms
+Triton time: 0.288168ms
+  CUDA time: 0.223149ms, Performance: 1.29137x
+----------------------------------------------------------------------------------------------------
+Output all match, max abs diff:
+(Triton vs Torch) : 7.152557373046875e-07
+  (CUDA vs Torch) : 4.76837158203125e-07
+  (CUDA vs Triton): 7.152557373046875e-07
+----------------------------------------------------------------------------------------------------
+Output LSE all match, max abs diff:
+(Triton vs Torch) : 2.384185791015625e-07
+  (CUDA vs Torch) : 0.0
+  (CUDA vs Triton): 2.384185791015625e-07
+----------------------------------------------------------------------------------------------------
+All output values test passed! All inf values are correctly replaced with -inf.
+----------------------------------------------------------------------------------------------------
+.
+NUM_TOKENS:512, NUM_HEADS:16, HEAD_SIZE:128, DTYPE: torch.float16, Device: NVIDIA GeForce RTX 4070
+ Torch time: 0.221971ms
+Triton time: 0.030738ms
+  CUDA time: 0.007434ms, Performance: 4.13495x
+----------------------------------------------------------------------------------------------------
+Output all match, max abs diff:
+(Triton vs Torch) : 0.001552581787109375
+  (CUDA vs Torch) : 0.001552581787109375
+  (CUDA vs Triton): 0.0009765625
+----------------------------------------------------------------------------------------------------
+Output LSE all match, max abs diff:
+(Triton vs Torch) : 2.384185791015625e-07
+  (CUDA vs Torch) : 0.0
+  (CUDA vs Triton): 2.384185791015625e-07
+----------------------------------------------------------------------------------------------------
+All output values test passed! All inf values are correctly replaced with -inf.
+----------------------------------------------------------------------------------------------------
+.
+NUM_TOKENS:613, NUM_HEADS:16, HEAD_SIZE:128, DTYPE: torch.float16, Device: NVIDIA GeForce RTX 4070
+ Torch time: 0.312522ms
+Triton time: 0.033918ms
+  CUDA time: 0.012138ms, Performance: 2.79449x
+----------------------------------------------------------------------------------------------------
+Output all match, max abs diff:
+(Triton vs Torch) : 0.0014162063598632812
+  (CUDA vs Torch) : 0.0014162063598632812
+  (CUDA vs Triton): 0.001953125
+----------------------------------------------------------------------------------------------------
+Output LSE all match, max abs diff:
+(Triton vs Torch) : 2.384185791015625e-07
+  (CUDA vs Torch) : 0.0
+  (CUDA vs Triton): 2.384185791015625e-07
+----------------------------------------------------------------------------------------------------
+All output values test passed! All inf values are correctly replaced with -inf.
+----------------------------------------------------------------------------------------------------
+.
+NUM_TOKENS:1536, NUM_HEADS:16, HEAD_SIZE:128, DTYPE: torch.float16, Device: NVIDIA GeForce RTX 4070
+ Torch time: 0.337168ms
+Triton time: 0.053488ms
+  CUDA time: 0.015640ms, Performance: 3.41995x
+----------------------------------------------------------------------------------------------------
+Output all match, max abs diff:
+(Triton vs Torch) : 0.0017142295837402344
+  (CUDA vs Torch) : 0.0017142295837402344
+  (CUDA vs Triton): 0.0009765625
+----------------------------------------------------------------------------------------------------
+Output LSE all match, max abs diff:
+(Triton vs Torch) : 2.384185791015625e-07
+  (CUDA vs Torch) : 0.0
+  (CUDA vs Triton): 2.384185791015625e-07
+----------------------------------------------------------------------------------------------------
+All output values test passed! All inf values are correctly replaced with -inf.
+----------------------------------------------------------------------------------------------------
+.
+NUM_TOKENS:1724, NUM_HEADS:16, HEAD_SIZE:128, DTYPE: torch.float16, Device: NVIDIA GeForce RTX 4070
+ Torch time: 0.621446ms
+Triton time: 0.090371ms
+  CUDA time: 0.065246ms, Performance: 1.38508x
+----------------------------------------------------------------------------------------------------
+Output all match, max abs diff:
+(Triton vs Torch) : 0.0018935203552246094
+  (CUDA vs Torch) : 0.0018935203552246094
+  (CUDA vs Triton): 0.001953125
+----------------------------------------------------------------------------------------------------
+Output LSE all match, max abs diff:
+(Triton vs Torch) : 2.384185791015625e-07
+  (CUDA vs Torch) : 0.0
+  (CUDA vs Triton): 2.384185791015625e-07
+----------------------------------------------------------------------------------------------------
+All output values test passed! All inf values are correctly replaced with -inf.
+----------------------------------------------------------------------------------------------------
+.
+NUM_TOKENS:4096, NUM_HEADS:16, HEAD_SIZE:128, DTYPE: torch.float16, Device: NVIDIA GeForce RTX 4070
+ Torch time: 0.697582ms
+Triton time: 0.156834ms
+  CUDA time: 0.109042ms, Performance: 1.43829x
+----------------------------------------------------------------------------------------------------
+Output all match, max abs diff:
+(Triton vs Torch) : 0.0019421577453613281
+  (CUDA vs Torch) : 0.0019421577453613281
+  (CUDA vs Triton): 0.001953125
+----------------------------------------------------------------------------------------------------
+Output LSE all match, max abs diff:
+(Triton vs Torch) : 2.384185791015625e-07
+  (CUDA vs Torch) : 0.0
+  (CUDA vs Triton): 2.384185791015625e-07
+----------------------------------------------------------------------------------------------------
+All output values test passed! All inf values are correctly replaced with -inf.
+----------------------------------------------------------------------------------------------------
+.
+NUM_TOKENS:512, NUM_HEADS:16, HEAD_SIZE:128, DTYPE: torch.bfloat16, Device: NVIDIA GeForce RTX 4070
+ Torch time: 0.212787ms
+Triton time: 0.029195ms
+  CUDA time: 0.010042ms, Performance: 2.90743x
+----------------------------------------------------------------------------------------------------
+Output all match, max abs diff:
+(Triton vs Torch) : 0.007811069488525391
+  (CUDA vs Torch) : 0.007811069488525391
+  (CUDA vs Triton): 0.00390625
+----------------------------------------------------------------------------------------------------
+Output LSE all match, max abs diff:
+(Triton vs Torch) : 2.384185791015625e-07
+  (CUDA vs Torch) : 0.0
+  (CUDA vs Triton): 2.384185791015625e-07
+----------------------------------------------------------------------------------------------------
+All output values test passed! All inf values are correctly replaced with -inf.
+----------------------------------------------------------------------------------------------------
+.
+NUM_TOKENS:613, NUM_HEADS:16, HEAD_SIZE:128, DTYPE: torch.bfloat16, Device: NVIDIA GeForce RTX 4070
+ Torch time: 0.203587ms
+Triton time: 0.032002ms
+  CUDA time: 0.007672ms, Performance: 4.17122x
+----------------------------------------------------------------------------------------------------
+Output all match, max abs diff:
+(Triton vs Torch) : 0.015478134155273438
+  (CUDA vs Torch) : 0.015478134155273438
+  (CUDA vs Triton): 0.00390625
+----------------------------------------------------------------------------------------------------
+Output LSE all match, max abs diff:
+(Triton vs Torch) : 2.384185791015625e-07
+  (CUDA vs Torch) : 0.0
+  (CUDA vs Triton): 2.384185791015625e-07
+----------------------------------------------------------------------------------------------------
+All output values test passed! All inf values are correctly replaced with -inf.
+----------------------------------------------------------------------------------------------------
+.
+NUM_TOKENS:1536, NUM_HEADS:16, HEAD_SIZE:128, DTYPE: torch.bfloat16, Device: NVIDIA GeForce RTX 4070
+ Torch time: 0.298765ms
+Triton time: 0.048526ms
+  CUDA time: 0.013706ms, Performance: 3.54063x
+----------------------------------------------------------------------------------------------------
+Output all match, max abs diff:
+(Triton vs Torch) : 0.015296459197998047
+  (CUDA vs Torch) : 0.015296459197998047
+  (CUDA vs Triton): 0.0078125
+----------------------------------------------------------------------------------------------------
+Output LSE all match, max abs diff:
+(Triton vs Torch) : 2.384185791015625e-07
+  (CUDA vs Torch) : 0.0
+  (CUDA vs Triton): 2.384185791015625e-07
+----------------------------------------------------------------------------------------------------
+All output values test passed! All inf values are correctly replaced with -inf.
+----------------------------------------------------------------------------------------------------
+.
+NUM_TOKENS:1724, NUM_HEADS:16, HEAD_SIZE:128, DTYPE: torch.bfloat16, Device: NVIDIA GeForce RTX 4070
+ Torch time: 0.322578ms
+Triton time: 0.061867ms
+  CUDA time: 0.014518ms, Performance: 4.26130x
+----------------------------------------------------------------------------------------------------
+Output all match, max abs diff:
+(Triton vs Torch) : 0.015037059783935547
+  (CUDA vs Torch) : 0.015037059783935547
+  (CUDA vs Triton): 0.015625
+----------------------------------------------------------------------------------------------------
+Output LSE all match, max abs diff:
+(Triton vs Torch) : 2.384185791015625e-07
+  (CUDA vs Torch) : 0.0
+  (CUDA vs Triton): 2.384185791015625e-07
+----------------------------------------------------------------------------------------------------
+All output values test passed! All inf values are correctly replaced with -inf.
+----------------------------------------------------------------------------------------------------
+.
+NUM_TOKENS:4096, NUM_HEADS:16, HEAD_SIZE:128, DTYPE: torch.bfloat16, Device: NVIDIA GeForce RTX 4070
+ Torch time: 1.068326ms
+Triton time: 0.199022ms
+  CUDA time: 0.111296ms, Performance: 1.78823x
+----------------------------------------------------------------------------------------------------
+Output all match, max abs diff:
+(Triton vs Torch) : 0.01554250717163086
+  (CUDA vs Torch) : 0.01554250717163086
+  (CUDA vs Triton): 0.0078125
+----------------------------------------------------------------------------------------------------
+Output LSE all match, max abs diff:
+(Triton vs Torch) : 2.384185791015625e-07
+  (CUDA vs Torch) : 0.0
+  (CUDA vs Triton): 2.384185791015625e-07
+----------------------------------------------------------------------------------------------------
+All output values test passed! All inf values are correctly replaced with -inf.
+----------------------------------------------------------------------------------------------------
+| tokens | heads | headsize | dtype | device | torch | triton | cuda | speedup |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 512 | 16 | 128 | float32 | GeForce RTX 4070 | 0.2260ms | 0.0493ms | 0.0123ms | 4.0057x |
+| 613 | 16 | 128 | float32 | GeForce RTX 4070 | 0.2231ms | 0.0451ms | 0.0222ms | 2.0264x |
+| 1536 | 16 | 128 | float32 | GeForce RTX 4070 | 0.3195ms | 0.0741ms | 0.0414ms | 1.7917x |
+| 1724 | 16 | 128 | float32 | GeForce RTX 4070 | 0.3548ms | 0.1215ms | 0.0926ms | 1.3124x |
+| 4096 | 16 | 128 | float32 | GeForce RTX 4070 | 1.0417ms | 0.2882ms | 0.2231ms | 1.2914x |
+| 512 | 16 | 128 | float16 | GeForce RTX 4070 | 0.2220ms | 0.0307ms | 0.0074ms | 4.1350x |
+| 613 | 16 | 128 | float16 | GeForce RTX 4070 | 0.3125ms | 0.0339ms | 0.0121ms | 2.7945x |
+| 1536 | 16 | 128 | float16 | GeForce RTX 4070 | 0.3372ms | 0.0535ms | 0.0156ms | 3.4199x |
+| 1724 | 16 | 128 | float16 | GeForce RTX 4070 | 0.6214ms | 0.0904ms | 0.0652ms | 1.3851x |
+| 4096 | 16 | 128 | float16 | GeForce RTX 4070 | 0.6976ms | 0.1568ms | 0.1090ms | 1.4383x |
+| 512 | 16 | 128 | bfloat16 | GeForce RTX 4070 | 0.2128ms | 0.0292ms | 0.0100ms | 2.9074x |
+| 613 | 16 | 128 | bfloat16 | GeForce RTX 4070 | 0.2036ms | 0.0320ms | 0.0077ms | 4.1712x |
+| 1536 | 16 | 128 | bfloat16 | GeForce RTX 4070 | 0.2988ms | 0.0485ms | 0.0137ms | 3.5406x |
+| 1724 | 16 | 128 | bfloat16 | GeForce RTX 4070 | 0.3226ms | 0.0619ms | 0.0145ms | 4.2613x |
+| 4096 | 16 | 128 | bfloat16 | GeForce RTX 4070 | 1.0683ms | 0.1990ms | 0.1113ms | 1.7882x |
+
+OUTPUT_LSE: True
+.
+
+============================== 15 passed in 2.68s ==============================

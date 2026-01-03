@@ -1,0 +1,7 @@
+https://github.com/shizhengLi/cuda-triton-learning/blob/main/docs/flashmla_study/02_multi_head_latent_attention_detailed.md
+Demo 编号	核心功能	关键输出
+1	基础 MLA 实现	输入 / 输出形状验证
+2	分块 MLA 注意力	长序列分块处理结果
+3	MLA vs MHA 性能对比	耗时、加速比
+4	带 KV 缓存的 MLA 推理	增量生成 token、缓存更新
+5	内存使用分析	内存占用、节省比例

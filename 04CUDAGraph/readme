@@ -1,0 +1,9 @@
+https://docs.pytorch.ac.cn/docs/stable/generated/torch.cuda.CUDAGraph.html
+
+CUDA Graph 核心流程：初始化静态张量 → Warmup 加载 Kernel → 捕获 Graph → 重放 Graph（所有 Demo 的通用逻辑）；
+静态张量是基础：地址固定，仅修改数值，避免显存重新分配的开销；
+Warmup 不可少：确保 Graph 捕获的是 “计算操作” 而非 “Kernel 编译操作”；
+LLM 场景适配：
+Decode 阶段单 token 推理是 Graph 的最佳应用场景（Kernel 启动开销占比高）；
+多批量预编译 + 批量匹配，兼顾显存效率与复用性；
+KV 缓存块数计算是显存管理的核心，确保 Graph 重放时 KV 缓存不溢出。
